@@ -1,0 +1,25 @@
+output/
+chroma_db/
+venv/
+data/
+env/
+.DS_Store
+
+*.sqlite
+
+__pycache__/
+# Python cache
+*.pyc
+*.pyo
+*.egg-info/
+.git/
+
+# virtual environments
+.env/
+
+# local databases
+*.sqlite
+*.db
+
+*.tar.gz
+/recovered_codex_logs_2026-03-20_to_2026-03-23
